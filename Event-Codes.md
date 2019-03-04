@@ -1,4 +1,4 @@
-PARSEC messages are split into several ranges:
+PARSEC event codes are split into several ranges:
 
 |Code Range|Description|
 |---|---|
