@@ -18,6 +18,15 @@ Here is every PARSEC message that comes out of the box:
 |0xB2|Multi-Device Note On|1 byte of data for the original note number. 1 byte of data for each additional device to command. Each byte contains an offset.|Tells the device at the address and subsequent devices to play a note. Each additional byte in the data portion controls an additional device. Each byte of the data portion contains an offset. The note the subsequent devices play is (the original note + offset) % 256.|
 |0xC1|Tempo Change|No message sent|Changes the tick to microsecond conversion, which changes the tempo of the playback|
 
+If the device address of the PARSEC message is 0xFF, the it is a broadcast event. All broadcast events are listed below.
+
+|Code|Name|Data|Description|
+|---|---|---|---|
+|0xA1|All Devices Idle|No data portion sent|Tells all devices to be able to be freely. Does not allow devices to play notes.|
+|0xA2|All Devices Standby|No data portion sent|Tells all devices to stop idling so they can play notes.|
+|0xB0|Sequence Begin|No data portion sent|Tells the arduino to prepare for sequence playback.|
+|0xE0|Sequence End|No data portion sent|Tells the arduino to stop playback and idle all devices.|
+
 Notes on specific Event Codes:
-* Event Codes 0xA3 and 0xA4 are intended for use only before the sequence starts, to allow someone to rate shafts to a starting position for a video.
-* Event Codes 0xA3, 0xA4, 0xB1, and 0xB2 are yet to be implemented, but are coming soon!
+* Broadcast Events 0xA1 and 0xA2 are intended for use only before the sequence starts, to allow someone to rate shafts to a starting position for a video.
+* Event Codes 0xB1, and 0xB2 are yet to be implemented, but are coming soon!
