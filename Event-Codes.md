@@ -2,9 +2,9 @@ PARSEC event codes are split into several ranges:
 
 |Code Range|Description|
 |---|---|
-|0xA0-0xAF|Device events, e.g. note on or off|
-|0xB0-0xBF|Multi-device events. Same as normal device events, but the event is intended for multiple devices in the same device type|
-|0xC0-0xCF|Silent events. These are events that need to happen at a specific time in the track, but the Arduino does not need to know about them, e.g. tempo events. No PARSEC message is sent for these events|
+|0xA0-0xAF|Device events, e.g. note on or off.|
+|0xB0-0xBF|Multi-device events. Same as normal device events, but the event is intended for multiple devices in the same device type.|
+|0xC0-0xCF|Silent events. These are events that need to happen at a specific time in the track, but the Arduino does not need to know about them, e.g. tempo events. No PARSEC message is sent for these events.|
 
 Here is every PARSEC message that comes out of the box:
 
