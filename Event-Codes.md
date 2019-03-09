@@ -29,4 +29,4 @@ If the device address of the PARSEC message is 0xFF, the it is a broadcast event
 
 Notes on specific Event Codes:
 * Broadcast Events 0xA1 and 0xA2 are intended for use only before the sequence starts, to allow someone to rate shafts to a starting position for a video.
-* Event Codes 0xB1, and 0xB2 are yet to be implemented, but are coming soon!
+* Event Codes 0xB1, and 0xB2 are yet to be implemented, and I am re-evaluating their inclusion in the project. The problem they were meant to solve is much less of a problem now and they may not be worth the increase in complexity.
