@@ -25,4 +25,4 @@ If the device address of the PARSEC message is 0xFF, the it is a broadcast event
 |0xE0|Sequence End|No data portion sent|Tells the arduino to stop playback and idle all devices.|
 
 Notes on specific Event Codes:
-* Broadcast Events 0xA1 and 0xA2 are intended for use only before the sequence starts, to allow someone to rate shafts to a starting position for a video.
+* Broadcast Events 0xA1 and 0xA2 are intended for use only before the sequence starts, to allow someone to rotate shafts to a starting position for a video.
