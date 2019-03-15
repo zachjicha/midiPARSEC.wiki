@@ -11,7 +11,7 @@ Downloading and running midiPARSEC is simple.
 To run the code:
 1. Open the arduino IDE and note which COM port your arduino is connected to.
 2. Open the commandline, type `cd <midiPARSEC.exe path>`.
-3. To run midiPARSEC, type `midiPARSEC <COMport> <midi file>
+3. To run midiPARSEC, type `midiPARSEC <COMport> <midi file>`
 
 Example usage:
 `midiPARSEC COM3 megalovania.mid`
