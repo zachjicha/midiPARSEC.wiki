@@ -14,4 +14,6 @@ To run the code:
 3. To run midiPARSEC, type `midiPARSEC <COMport> <midi file>`
 
 Example usage:
+
 `midiPARSEC COM3 megalovania.mid`
+
