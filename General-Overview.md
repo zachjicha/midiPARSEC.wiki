@@ -1,4 +1,4 @@
-midiPARSEC works by first parsing a midi file using a custom parsing method. It stores the midi sequence as a list of tracks, each track being a queue. By traversing the sequence, midi sequences are played on the stepper motors.
+midiPARSEC works by first parsing a midi file using a custom parser. It stores the midi sequence as a list of tracks, each track being a queue. By traversing the sequence, midi sequences are played on the stepper motors.
 
 During the playback of a midi sequence, there are two separate entities doing two different jobs:
 * The computer which essentially decides when to play when not to play notes.
