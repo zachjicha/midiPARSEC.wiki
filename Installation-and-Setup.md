@@ -18,5 +18,5 @@ Example usage:
 
 `midiPARSEC COM3 megalovania.mid`
 
-\<midi file\> can also be a path so `midiPARSEC COM3 .\Desktop\music\megalovania.mid` is also acceptable usage.
+\<midi file\> can also be a path so `midiPARSEC COM3 ..\Desktop\music\megalovania.mid` is also acceptable usage.
 
