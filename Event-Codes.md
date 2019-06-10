@@ -3,7 +3,7 @@ PARSEC event codes are split into several ranges:
 |Code Range|Description|
 |---|---|
 |0xA0-0xAF|Device events, e.g. note on or off.|
-|0xC0-0xCF|Conductor events. These are events that need to happen at a specific time in the track, but the Arduino does not need to know about them, e.g. tempo events. No PARSEC message is sent for these events.|
+|0xC0-0xCF|Conductor events. These are events that need to happen at a specific time in the track, but the Arduino does not need to know about them, e.g. tempo events. No PARSEC message is sent for these events. These events are all brought together into a single track called the conductor track, in which only conductor events occur, with the exception of end of track events, which can occur in any track.|
 
 Here is every PARSEC message that comes out of the box:
 
@@ -11,9 +11,9 @@ Here is every PARSEC message that comes out of the box:
 |---|---|---|---|
 |0xA1|Note Off|No data portion sent.|Tells the device at the address to stop playing.|
 |0xA2|Note On|1 byte of data used to send midi note number|Tells the device at the address to play a specific note.|
-|0xA3|Device Idle|No data portion sent.|Tells the device at the address to idle, allowing the shaft to be rotated freely, but not allowing notes to be played|
-|0xA4|Device Standby|No data portion sent|Tells the device at the address to standby, disallowing free rotation of the shaft, but allowing notes to be played|
+|0xC0|Null Event|No message sent|An event that makes the conductor track wait and do nothing.|
 |0xC1|Tempo Change|No message sent|Changes the tick to microsecond conversion, which changes the tempo of the playback|
+|0xCF|End of Track|No message sent|Denotes the end of a track|
 
 If the device address of the PARSEC message is 0xFF, the it is a broadcast event. All broadcast events are listed below.
 
