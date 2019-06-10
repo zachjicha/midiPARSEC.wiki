@@ -19,7 +19,7 @@ If the device address of the PARSEC message is 0xFF, the it is a broadcast event
 
 |Code|Name|Data|Description|
 |---|---|---|---|
-|0xA1|All Devices Idle|No data portion sent|Tells all devices to be able to be freely. Does not allow devices to play notes.|
+|0xA1|All Devices Idle|No data portion sent|Tells all devices to be able to move freely. Does not allow devices to play notes.|
 |0xA2|All Devices Standby|No data portion sent|Tells all devices to stop idling so they can play notes.|
 |0xB0|Sequence Begin|No data portion sent|Tells the arduino to prepare for sequence playback.|
 |0xE0|Sequence End|No data portion sent|Tells the arduino to stop playback and idle all devices.|
