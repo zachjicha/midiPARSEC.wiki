@@ -2,7 +2,7 @@ Downloading and running midiPARSEC is simple.
 
 1. Go to the [releases page](https://github.com/zachjicha13/midiPARSEC/releases)
 2. Download the latest midiPARSEC_binaries.zip and source code zip and unzip the source code.
-3. Inside the unzipped directory are 2 directories: ArduinoParsec and midiPARSEC. For now, we only care about ArduinoParsec, but if you want to see how midiPARSEC works, you can look at the midiPARSEC directory.
+3. Inside the unzipped source code directory are 2 directories: ArduinoParsec and midiPARSEC. For now, we only care about ArduinoParsec, but if you want to see how midiPARSEC works, you can look at the midiPARSEC directory.
 4. Open ArduinoParsec.ino in the ArduinoParsec folder in the arduino IDE.
 5. Change any pins you need to based on your motor setup in the StepperMotor.c file.
 6. Upload the arduino code to your arduino.
